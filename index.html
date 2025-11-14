@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hugh Truong - Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="wii-menu">
+        <!-- Background animated squares -->
+        <div class="background-circles" id="backgroundSquares"></div>
+
+        <!-- Top bar with time/date -->
+        <div class="top-bar">
+            <div class="wii-logo">Welcome!</div>
+            <div class="right-info">
+                <div class="date-time-container">
+                    <span class="date" id="date">11/13 (Wed)</span>
+                    <div class="time-container">
+                        <img src="icons/time/afternoon.png" alt="Time of day" class="time-icon" id="timeIcon">
+                        <span class="time" id="time">12:00</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Main content area -->
+        <div class="main-screen-wrapper">
+            <!-- Left arrow -->
+            <button class="nav-arrow left-arrow" id="leftArrow">
+                <svg width="40" height="40" viewBox="0 0 40 40" fill="none">
+                    <path d="M25 10L15 20L25 30" stroke="white" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+            </button>
+
+            <!-- Center display screen -->
+            <div class="center-display">
+                <div class="content-area" id="contentArea">
+                    <!-- Content will be loaded here by JavaScript -->
+                </div>
+            </div>
+
+            <!-- Right arrow -->
+            <button class="nav-arrow right-arrow" id="rightArrow">
+                <svg width="40" height="40" viewBox="0 0 40 40" fill="none">
+                    <path d="M15 10L25 20L15 30" stroke="white" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+            </button>
+        </div>
+
+        <!-- Bottom channel selector -->
+        <div class="channel-selector">
+            <div class="channel-dots" id="channelDots">
+                <button class="channel-dot active" data-index="0">
+                    <img src="icons/about.png" alt="About">
+                </button>
+                <button class="channel-dot" data-index="1">
+                    <img src="icons/projects.png" alt="Projects">
+                </button>
+                <button class="channel-dot" data-index="2">
+                    <img src="icons/contact.png" alt="Contact">
+                </button>
+                <button class="channel-dot" data-index="3">
+                    <img src="icons/resume.png" alt="Resume">
+                </button>
+            </div>
+        </div>
+
+        <!-- Bottom bar -->
+        <div class="bottom-bar">
+        </div>
+    </div>
+
+    <!-- Chat Widget -->
+    <button class="chat-button" id="chatButton">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2">
+            <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+        </svg>
+    </button>
+
+    <div class="chat-window" id="chatWindow">
+        <div class="chat-header">
+            <h3>Chat</h3>
+            <button class="chat-close" id="chatClose">&times;</button>
+        </div>
+        <div class="chat-body">
+            <p>Hi! Thanks for visiting my portfolio.</p>
+            <p>Feel free to reach out via the Contact section!</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
